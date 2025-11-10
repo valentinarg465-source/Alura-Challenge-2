@@ -1,0 +1,5 @@
+tienda,ingreso_total,ventas_registradas,calificacion_promedio,envio_promedio,tiene_geo
+tienda_1,1150880400.0,2359,,,True
+tienda_2,1116343500.0,2359,,,True
+tienda_3,1098019600.0,2359,,,True
+tienda_4,1038375700.0,2358,,,True
